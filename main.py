@@ -9,7 +9,7 @@ where the grader picks it up.
 
 import os
 
-TEXT = """SEVEN-DAY DESK-BREAK PLAN - 5 minutes a day, no equipment, do it mid-morning.
+TEXT = """SEVEN-DAY DESK-BREAK PLAN - 5 minutes a day, no equipment, done mid-morning before stiffness sets in.
 Day 1, neck and shoulders: ear-to-shoulder tilts, 20 seconds each side, twice; shoulder rolls, 10 forward and 10 back; squeeze shoulder blades together, 5 seconds, 5 times.
 Day 2, eyes: look 20 feet away for 20 seconds, 3 times; slow eye circles, 5 each way; palms over closed eyes, rest 1 minute.
 Day 3, back: stand, hands on hips, lean gently back 5 seconds, 5 times; side bends, 8 each side; calf raises, 15.
